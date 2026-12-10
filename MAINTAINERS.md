@@ -9,7 +9,6 @@ This document contains a list of maintainers in this repo. See [opensearch-proje
 | Subhobrata Dey            | [sbcd90](https://github.com/sbcd90)                   | Amazon      |
 | shephali mittal           | [Shephalimittal](https://github.com/Shephalimittal)   | Amazon      |
 | Nishchay Malhotra         | [nishchay21](https://github.com/nishchay21)           | Amazon      |
-| Ranjith Ramachandra       | [rramachand21](https://github.com/rramachand21)       | Amazon      |
 
 
 ## Previous Maintainers
@@ -32,3 +31,4 @@ This document contains a list of maintainers in this repo. See [opensearch-proje
 | DevJhaAbhishek    | [DevJhaAbhishek](https://github.com/DevJhaAbhishek)   | Amazon      |
 | Varunsrivathsa Venkatesha | [varunsrivathsav](https://github.com/varunsrivathsav) | Amazon      |
 | Chenyang Ji               | [ansjcy](https://github.com/ansjcy)                   | Amazon      |
+| Ranjith Ramachandra       | [rramachand21](https://github.com/rramachand21)       | Amazon      |
